@@ -1,8 +1,10 @@
 # Website
 
-This website is built using [Docusaurus 2](https://docusaurus.io/), a modern static website generator.
+This website is built using [Docusaurus 3](https://docusaurus.io/), a modern static website generator.
 
 ### Installation
+
+Use Node.js 22.13 or newer and enable Yarn with `corepack enable`.
 
 ```
 $ yarn
