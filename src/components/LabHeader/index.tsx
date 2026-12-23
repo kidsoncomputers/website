@@ -16,7 +16,7 @@ const LabHeader : React.FC<LabHeaderProps> = ({ location, locationUrl='', dateEs
           <div className={styles.tableCell}>
             {
               locationUrl ? (
-                <a href={locationUrl} target="_blank">{location}</a>
+                <a href={locationUrl} target="_blank" rel="noopener noreferrer">{location}</a>
               ) : (
                 location
             )}
