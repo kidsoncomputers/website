@@ -10,7 +10,9 @@ const config = {
     url: 'https://dev.kidsoncomputers.org',
     baseUrl: '/',
     onBrokenLinks: 'throw',
-    onBrokenMarkdownLinks: 'warn',
+    markdown: {
+        hooks: {onBrokenMarkdownLinks: 'warn'},
+    },
     favicon: 'img/favicon.ico',
 
     // GitHub pages deployment config.
