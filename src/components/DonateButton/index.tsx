@@ -5,7 +5,7 @@ import styles from './styles.module.css';
 
 export default function DonateButton(): JSX.Element {
   return (
-    <form action="https://www.paypal.com/donate" method="post" target="_blank">
+    <form action="https://www.paypal.com/donate" method="post" target="_blank" rel="noopener noreferrer">
       <div className={styles.donateButton}>
         <input type="hidden" name="hosted_button_id" value="NDTYRRQFLDTGY" />
         <input type="image" src={useBaseUrl("img/logo.svg")} style={{border: 0}} name="submit" title="Kids on Computers" alt="Donate with PayPal button" />
